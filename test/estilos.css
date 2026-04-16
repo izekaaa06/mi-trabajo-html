@@ -1,0 +1,9 @@
+body {
+    background-color: #1e1e1e;
+    color: white;
+    text-align: center;
+}
+
+.imagenes img {
+    width: 400px;
+}
